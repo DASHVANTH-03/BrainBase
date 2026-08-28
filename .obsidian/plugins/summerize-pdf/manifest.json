@@ -1,0 +1,9 @@
+{
+  "id": "pdf-sidecar-generator",
+  "name": "PDF Sidecar Generator",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Generates AI metadata sidecar notes for Xournal++ exported PDFs on demand.",
+  "author": "User",
+  "isDesktopOnly": true
+}
