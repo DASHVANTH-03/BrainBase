@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/sensors.md",
+                "file": "Readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sensors"
+              "title": "Readme"
             }
           }
         ]
@@ -202,8 +202,9 @@
   },
   "active": "b8729a356f113f20",
   "lastOpenFiles": [
-    "Notes/sensors.pdf",
     "Notes/sensors.md",
+    "Readme.md",
+    "Notes/sensors.pdf",
     "Notes/Untitled.md",
     "Notes/sensors.xopp",
     "Notes/Notes.pdf",
