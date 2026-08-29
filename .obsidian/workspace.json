@@ -200,21 +200,22 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "b8729a356f113f20",
+  "active": "de1cdb0870abac07",
   "lastOpenFiles": [
-    "Notes/sensors.md",
+    "Elementary Circuits/Voltage Divider.pdf",
+    "Elementary Circuits/Voltage Divider.xopp",
+    "Elementary Circuits",
+    "College Notes/sensors.md",
     "Readme.md",
-    "Notes/sensors.pdf",
+    "College Notes/sensors.pdf",
     "Notes/Untitled.md",
-    "Notes/sensors.xopp",
+    "College Notes/sensors.xopp",
     "Notes/Notes.pdf",
     "Notes/Notes.xopp",
     "Notes/t.pdf",
     "Notes/test.pdf",
     "Notes/test.xopp",
     "Notes/t.xopp",
-    "Notes",
-    "test.xopp",
     "Welcome.md"
   ]
 }
