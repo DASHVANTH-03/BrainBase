@@ -36,12 +36,12 @@ This document provides an in-depth exploration of sensors, transducers, and tran
 - [[Wheatstone Bridge]]
 - [[Steinhart-Hart Equation]]
 - [[Resistance Temperature Detector]]
+- [[Thermistor]]
 - [[Light Dependent Resistor]]
 - [[Transfer Function]]
-- [[Positive Temperature Coefficient]]
 
 ## References & Cited Resources
 - *No explicit external references or textbooks cited in notes.*
 
 ## Source Document
-![[sensors.pdf]]
+![[Sensor.pdf]]

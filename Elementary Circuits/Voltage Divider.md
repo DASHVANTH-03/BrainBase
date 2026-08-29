@@ -1,13 +1,14 @@
 ---
 type: sidecar-pdf
-summary: "A comprehensive note detailing resistive and capacitive voltage dividers, equation derivations using KVL and impedances, and practical circuit applications."
+summary: "This document covers the principles, derivations, and applications of both resistive and capacitive voltage divider circuits."
 tags:
   - voltage-divider
   - circuit-analysis
   - resistive-divider
   - capacitive-divider
+  - kvl
   - impedance
-  - sensor-design
+  - electronics
 concepts:
   - "[Voltage Divider]"
   - "[Resistive Voltage Divider]"
@@ -15,29 +16,32 @@ concepts:
   - "[Kirchhoff's Voltage Law]"
   - "[Impedance]"
   - "[Logic Level Shifter]"
+  - "[Sensor Design]"
 ---
 
 ## Summary & Detailed Breakdown
-The notes examine both resistive and capacitive voltage divider configurations, outlining how an input voltage is distributed across series components. Using Kirchhoff's Voltage Law (KVL), a general impedance-based voltage divider formula is derived, showing that the output voltage equals the input voltage multiplied by the ratio of the target impedance to the total series impedance. Additionally, the text covers common practical applications including sensor designs with LDRs and thermistors, high-voltage measurement, and crude logic-level shifting from 5V to 3.3V, while noting that the output voltage can never exceed the input voltage.
+The notes provide a comprehensive overview of voltage dividers, comparing resistive and capacitive implementations. The resistive voltage divider yields an output voltage of $V_{out} = V_{DC} \frac{R_2}{R_1 + R_2}$, while the capacitive divider yields $V_{out} = V_{AC} \frac{C_2}{C_1 + C_2}$. Applying Kirchhoff's Voltage Law (KVL) across general impedances yields the universal divider equation $V_{out} = V_{in} \frac{Z_2}{Z_1 + Z_2}$. Key applications include sensor design (using LDRs and thermistors), high-voltage measurement, and functioning as a crude logic level shifter (e.g., dropping $5\text{V}$ logic down to $3.3\text{V}$). Note that the output voltage is always less than or equal to the input voltage ($V_{out} \le V_{in}$).
 
 ### Key Takeaways & Formulas
-- Resistive voltage divider output formula: V_out = V_DC * (R_2 / (R_1 + R_2)).
-- Capacitive voltage divider output formula: V_out = V_AC * (C_2 / (C_1 + C_2)).
-- General impedance voltage divider formula derived via KVL: V_out = V_in * (Z_2 / (Z_1 + Z_2)).
-- V_out represents the voltage drop across the impedance connected with respect to ground.
-- Voltage dividers are passive attenuation circuits where V_out is always less than or equal to V_in.
-- Common practical uses include sensor interfaces (LDRs, thermistors), high-voltage measurement, and simple 5V-to-3.3V logic level shifting.
+- Resistive voltage divider equation: $V_{out} = V_{DC} \frac{R_2}{R_1 + R_2}$
+- Capacitive voltage divider equation: $V_{out} = V_{AC} \frac{C_2}{C_1 + C_2}$
+- General impedance derivation using KVL: $I = \frac{V}{Z_1 + Z_2}$ leading to $V_{out} = V_{in} \frac{Z_2}{Z_1 + Z_2}$
+- Magnitude constraint: $V_{out} \le V_{in}$, meaning voltage is reduced and cannot be gained in passive divider circuits.
+- Commonly used in sensor design for LDRs and thermistors, high-voltage measurement, and crude logic level shifting from $5\text{V}$ to $3.3\text{V}$.
 
 ## Related Concepts
 - [[Voltage Divider]]
-- [[Resistive Voltage Divider]]
-- [[Capacitive Voltage Divider]]
+- [[Resistor]]
+- [[Capacitor]]
 - [[Kirchhoff's Voltage Law]]
 - [[Impedance]]
 - [[Logic Level Shifter]]
+- [[Sensor]]
+- [[Light Dependent Resistor]]
+- [[Thermistor]]
 
 ## References & Cited Resources
-- *No explicit external references or textbooks cited in notes.*
+- https://en.wikipedia.org/wiki/Voltage_divider
 
 ## Source Document
 ![[Voltage Divider.pdf]]

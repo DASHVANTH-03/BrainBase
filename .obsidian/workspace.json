@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "94786d50c722e794",
+        "id": "58b51ecae8926b4e",
         "type": "tabs",
         "children": [
           {
-            "id": "b8729a356f113f20",
+            "id": "a85eccad7e857356",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Elementary Circuits/Voltage Divider.md",
-                "mode": "source",
-                "source": false
+                "file": "Elementary Circuits/Termination Circuits(Bias Resistors).pdf"
               },
-              "icon": "lucide-file",
-              "title": "Voltage Divider"
+              "icon": "lucide-file-text",
+              "title": "Termination Circuits(Bias Resistors)"
             }
           }
         ]
@@ -200,22 +198,22 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "b8729a356f113f20",
+  "active": "a85eccad7e857356",
   "lastOpenFiles": [
-    "Elementary Circuits/Voltage Divider.pdf",
     "Elementary Circuits/Voltage Divider.md",
-    "Readme.md",
+    "Elementary Circuits/Termination Circuits(Bias Resistors).pdf",
+    "Elementary Circuits/Termination Circuits(Bias Resistors).xopp",
+    "College Notes/Sensor.md",
+    "Elementary Circuits/Voltage Divider.pdf",
     "Elementary Circuits/Voltage Divider.xopp~",
+    "Readme.md",
     "Elementary Circuits/Voltage Divider.xopp",
     "Elementary Circuits",
-    "College Notes/sensors.md",
-    "College Notes/sensors.pdf",
+    "College Notes/Sensor.pdf",
     "Notes/Untitled.md",
-    "College Notes/sensors.xopp",
+    "College Notes/Sensor.xopp",
     "Notes/Notes.pdf",
     "Notes/Notes.xopp",
-    "Notes/t.pdf",
-    "Notes/test.pdf",
     "Welcome.md"
   ]
 }
