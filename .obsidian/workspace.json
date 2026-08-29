@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Readme.md",
+                "file": "Elementary Circuits/Voltage Divider.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Readme"
+              "title": "Voltage Divider"
             }
           }
         ]
@@ -200,13 +200,15 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "de1cdb0870abac07",
+  "active": "b8729a356f113f20",
   "lastOpenFiles": [
     "Elementary Circuits/Voltage Divider.pdf",
+    "Elementary Circuits/Voltage Divider.md",
+    "Readme.md",
+    "Elementary Circuits/Voltage Divider.xopp~",
     "Elementary Circuits/Voltage Divider.xopp",
     "Elementary Circuits",
     "College Notes/sensors.md",
-    "Readme.md",
     "College Notes/sensors.pdf",
     "Notes/Untitled.md",
     "College Notes/sensors.xopp",
@@ -214,8 +216,6 @@
     "Notes/Notes.xopp",
     "Notes/t.pdf",
     "Notes/test.pdf",
-    "Notes/test.xopp",
-    "Notes/t.xopp",
     "Welcome.md"
   ]
 }

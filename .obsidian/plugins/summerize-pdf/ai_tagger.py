@@ -8,11 +8,21 @@ from google import genai
 from google.genai import types
 
 class NoteMetadata(BaseModel):
-    brief_summary: str = Field(description="A concise 1-sentence summary specifically for the YAML frontmatter.")
-    detailed_summary: str = Field(description="A thorough multi-sentence overview breaking down key insights and derivations.")
-    tags: list[str] = Field(description="5 to 8 lower-case hyphenated tags covering primary concepts.")
-    concepts: list[str] = Field(description="4 to 8 primary technical terms, circuits, or equations for Obsidian wiki-links.")
-    key_takeaways: list[str] = Field(description="Granular bullet points of key mathematical formulas, circuit parameters, or takeaways.")
+    brief_summary: str = Field(
+        description="A concise 1-sentence summary specifically for the YAML frontmatter. Format any inline math or variable names using single dollar signs like $V_{out}$."
+    )
+    detailed_summary: str = Field(
+        description="A thorough multi-sentence overview breaking down key insights and derivations. Use standard LaTeX ($...$ or $$...$$) for all mathematical expressions and variable names."
+    )
+    tags: list[str] = Field(
+        description="5 to 8 lower-case hyphenated tags covering primary concepts."
+    )
+    concepts: list[str] = Field(
+        description="4 to 8 primary technical terms, circuits, or equation names for Obsidian wiki-links."
+    )
+    key_takeaways: list[str] = Field(
+        description="Granular bullet points of key circuit parameters, derivation steps, or equations. Every mathematical formula must be explicitly rendered in LaTeX format ($...$ or $$...$$)."
+    )
     references: list[str] = Field(
         default_factory=list,
         description="Explicit references found in the PDF (e.g., textbook titles, author names, web links, video titles, or paper citations). Leave empty if none are mentioned."
@@ -43,9 +53,14 @@ def process_pdf_to_obsidian(pdf_path):
     prompt = """
     Analyze all pages of the attached handwritten notes, equations, and diagrams.
     Extract technical metadata strictly according to the provided JSON schema.
-    Look specifically for any external references mentioned in the text (such as textbook names, standard reference books, video/lecture titles, or URLs).
-    Ensure brief_summary, detailed_summary, and key_takeaways provide distinct value without repeating identical text.
-    Do NOT perform word-for-word OCR transcription.
+    
+    CRITICAL FORMATTING REQUIREMENT FOR MATHEMATICAL EXPRESSIONS:
+    - Do NOT use plain text or Unicode characters for math (e.g., avoid writing "G(s) = K / (1 + sT)" or "alpha * delta").
+    - Always format all variables, transfer functions, units, and formulas in proper LaTeX.
+    - Use inline LaTeX `$ ... $` for inline variables and equations (e.g., `$G(s) = \\frac{K}{1 + sT}$`, `$\\alpha$`).
+    - Use display block LaTeX `$$ ... $$` for standalone equations or key derivations.
+    - Look specifically for external references mentioned in the text (such as textbook names, video titles, or URLs).
+    - Do NOT perform word-for-word OCR transcription.
     """
     contents_payload.append(prompt)
 
