@@ -30,15 +30,12 @@ The notes provide a comprehensive overview of voltage dividers, comparing resist
 - Commonly used in sensor design for LDRs and thermistors, high-voltage measurement, and crude logic level shifting from $5\text{V}$ to $3.3\text{V}$.
 
 ## Related Concepts
-- [[Voltage Divider]]
 - [[Resistor]]
 - [[Capacitor]]
 - [[Kirchhoff's Voltage Law]]
 - [[Impedance]]
 - [[Logic Level Shifter]]
-- [[Sensor]]
-- [[Light Dependent Resistor]]
-- [[Thermistor]]
+- [[Resistive Sensors]]
 
 ## References & Cited Resources
 - https://en.wikipedia.org/wiki/Voltage_divider
