@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "College Notes/Sensors/Sensor Basics.md",
+                "file": "Elementary Circuits/Diode Circuits/Clipper.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sensor Basics"
+              "title": "Clipper"
             }
           }
         ],
@@ -217,10 +217,10 @@
   },
   "active": "159abb4790acfbc8",
   "lastOpenFiles": [
+    "College Notes/Sensors/Sensor Basics.md",
     "College Notes/Sensors/Resistive Sensors.md",
     "College Notes/Sensors/Resistive Sensors.pdf",
     "Elementary Circuits/Voltage Divider.md",
-    "College Notes/Sensors/Sensor Basics.md",
     "College Notes/Sensors/Sensor Basics.pdf",
     "College Notes/Sensors/Resistive Sensors.xopp",
     "College Notes/Sensors/Sensor Basics.xopp",
