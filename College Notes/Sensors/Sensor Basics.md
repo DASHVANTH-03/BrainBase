@@ -1,6 +1,6 @@
 ---
 type: sidecar-pdf
-summary: "An introductory guide on transduction, sensors, and their static and dynamic characteristics including sensitivity, transfer functions, and classifications."
+summary: An introductory guide on transduction, sensors, and their static and dynamic characteristics including sensitivity, transfer functions, and classifications.
 tags:
   - sensors
   - transducers
@@ -8,6 +8,7 @@ tags:
   - dynamic-characteristics
   - transfer-function
   - instrumentation
+  - electronics
 concepts:
   - "[Transduction]"
   - "[Transducer]"

@@ -1,6 +1,6 @@
 ---
 type: sidecar-pdf
-summary: "A comprehensive set of handwritten lecture notes explaining the operation, waveforms, and transfer characteristics of unbiased, positively biased, and negatively biased positive clipper (limiter) circuits."
+summary: A comprehensive set of handwritten lecture notes explaining the operation, waveforms, and transfer characteristics of unbiased, positively biased, and negatively biased positive clipper (limiter) circuits.
 tags:
   - clipper-circuit
   - limiter-circuit
@@ -8,6 +8,7 @@ tags:
   - analog-electronics
   - wave-shaping
   - transfer-characteristics
+  - electronics
 concepts:
   - "[Positive Clipper]"
   - "[Limiter Circuit]"

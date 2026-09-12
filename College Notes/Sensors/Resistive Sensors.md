@@ -1,6 +1,6 @@
 ---
 type: sidecar-pdf
-summary: "Comprehensive overview of thermal, optical, and mechanical sensors covering theory, material properties, and measurement circuits like voltage dividers and Wheatstone bridges."
+summary: Comprehensive overview of thermal, optical, and mechanical sensors covering theory, material properties, and measurement circuits like voltage dividers and Wheatstone bridges.
 tags:
   - thermal-sensors
   - resistive-sensors
@@ -8,7 +8,9 @@ tags:
   - rtd
   - ldr
   - wheatstone-bridge
-  - sensor-circuit
+  - sensors
+  - electronics
+  - voltage-divider
 concepts:
   - "[Thermistors]"
   - "[Resistance Temperature Detector]"

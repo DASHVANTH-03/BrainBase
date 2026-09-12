@@ -1,14 +1,14 @@
 ---
 type: sidecar-pdf
-summary: "This document covers the principles, derivations, and applications of both resistive and capacitive voltage divider circuits."
+summary: This document covers the principles, derivations, and applications of both resistive and capacitive voltage divider circuits.
 tags:
   - voltage-divider
-  - circuit-analysis
   - resistive-divider
   - capacitive-divider
   - kvl
   - impedance
   - electronics
+  - sensors
 concepts:
   - "[Voltage Divider]"
   - "[Resistive Voltage Divider]"
