@@ -11,28 +11,15 @@
             "id": "a85eccad7e857356",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "159abb4790acfbc8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "College Notes/Sensors/Resistive Sensors.md",
-                "mode": "source",
-                "source": false
+                "file": "College Notes/Circuits/MOSFET.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Resistive Sensors"
+              "icon": "lucide-file-text",
+              "title": "MOSFET"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -211,12 +198,16 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "159abb4790acfbc8",
+  "active": "a85eccad7e857356",
   "lastOpenFiles": [
+    "College Notes/Sensors/Resistive Sensors.pdf",
+    "College Notes/Sensors/Resistive Sensors.md",
+    "College Notes/Circuits/Untitled.md",
+    "College Notes/Circuits/MOSFET.pdf",
+    "College Notes/Circuits/MOSFET.xopp",
+    "College Notes/Circuits",
     "College Notes/Sensors/Sensor Basics.md",
     "Elementary Circuits/Voltage Divider.md",
-    "College Notes/Sensors/Resistive Sensors.md",
-    "College Notes/Sensors/Resistive Sensors.pdf",
     "Elementary Circuits/Termination Circuits(Bias Resistors).pdf",
     "Elementary Circuits/Diode Circuits/Clipper.md",
     "College Notes/Data Science/Statistical Measure.md",
@@ -228,9 +219,6 @@
     "College Notes/Data Science/Probability.pdf",
     "College Notes/Data Science/Measure of Central Tendency.pdf",
     "Elementary Circuits/Diode Circuits/Clipper.pdf",
-    "College Notes/Data Science",
-    "College Notes/Sensors/Sensor Basics.pdf",
-    "College Notes/Sensors/Resistive Sensors.xopp",
     "College Notes/Sensor.md",
     "College Notes/Untitled.md",
     "Positive Clipper.md",
