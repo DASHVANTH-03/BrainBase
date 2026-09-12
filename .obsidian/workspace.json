@@ -198,8 +198,10 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "a85eccad7e857356",
+  "active": "de1cdb0870abac07",
   "lastOpenFiles": [
+    "Elementary Circuits/Dependent Source.pdf",
+    "Elementary Circuits/Dependent Source.xopp",
     "College Notes/Sensors/Resistive Sensors.pdf",
     "College Notes/Sensors/Resistive Sensors.md",
     "College Notes/Circuits/Untitled.md",
@@ -218,7 +220,6 @@
     "College Notes/Data Science/Statistics.pdf",
     "College Notes/Data Science/Probability.pdf",
     "College Notes/Data Science/Measure of Central Tendency.pdf",
-    "Elementary Circuits/Diode Circuits/Clipper.pdf",
     "College Notes/Sensor.md",
     "College Notes/Untitled.md",
     "Positive Clipper.md",
