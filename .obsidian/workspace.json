@@ -11,12 +11,14 @@
             "id": "a85eccad7e857356",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "College Notes/Circuits/MOSFET.pdf"
+                "file": "Elementary Circuits/Dependent Source.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "MOSFET"
+              "icon": "lucide-file",
+              "title": "Dependent Source"
             }
           }
         ]
@@ -198,14 +200,16 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "de1cdb0870abac07",
+  "active": "a85eccad7e857356",
   "lastOpenFiles": [
     "Elementary Circuits/Dependent Source.pdf",
+    "Elementary Circuits/Dependent Source.md",
+    "College Notes/Circuits/MOSFET.pdf",
+    "Elementary Circuits/Dependent Source.xopp~",
     "Elementary Circuits/Dependent Source.xopp",
     "College Notes/Sensors/Resistive Sensors.pdf",
     "College Notes/Sensors/Resistive Sensors.md",
     "College Notes/Circuits/Untitled.md",
-    "College Notes/Circuits/MOSFET.pdf",
     "College Notes/Circuits/MOSFET.xopp",
     "College Notes/Circuits",
     "College Notes/Sensors/Sensor Basics.md",
@@ -218,8 +222,6 @@
     "College Notes/Data Science/Statistical Measure.pdf",
     "College Notes/Data Science/Statistics.md",
     "College Notes/Data Science/Statistics.pdf",
-    "College Notes/Data Science/Probability.pdf",
-    "College Notes/Data Science/Measure of Central Tendency.pdf",
     "College Notes/Sensor.md",
     "College Notes/Untitled.md",
     "Positive Clipper.md",
