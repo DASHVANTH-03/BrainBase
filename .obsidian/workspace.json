@@ -11,14 +11,12 @@
             "id": "a85eccad7e857356",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Elementary Circuits/Dependent Source.md",
-                "mode": "source",
-                "source": false
+                "file": "College Notes/Circuits/MOSFET.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Dependent Source"
+              "icon": "lucide-file-text",
+              "title": "MOSFET"
             }
           }
         ]
@@ -202,8 +200,9 @@
   },
   "active": "a85eccad7e857356",
   "lastOpenFiles": [
-    "Elementary Circuits/Dependent Source.pdf",
     "Elementary Circuits/Dependent Source.md",
+    "College Notes/Circuits/MOSFET.xopp~",
+    "Elementary Circuits/Dependent Source.pdf",
     "College Notes/Circuits/MOSFET.pdf",
     "Elementary Circuits/Dependent Source.xopp~",
     "Elementary Circuits/Dependent Source.xopp",
@@ -221,7 +220,6 @@
     "College Notes/Data Science/Measure of Central Tendency.md",
     "College Notes/Data Science/Statistical Measure.pdf",
     "College Notes/Data Science/Statistics.md",
-    "College Notes/Data Science/Statistics.pdf",
     "College Notes/Sensor.md",
     "College Notes/Untitled.md",
     "Positive Clipper.md",
