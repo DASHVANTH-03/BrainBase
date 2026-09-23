@@ -11,10 +11,12 @@
             "id": "e9a6989f29c46007",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "College Notes/Circuits/MOSFET.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "MOSFET"
             }
           }
         ]
@@ -196,11 +198,11 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "e9a6989f29c46007",
+  "active": "de1cdb0870abac07",
   "lastOpenFiles": [
+    "College Notes/Circuits/MOSFET.xopp~",
     "College Notes/Circuits/MOSFET.pdf",
     "Elementary Circuits/Dependent Source.md",
-    "College Notes/Circuits/MOSFET.xopp~",
     "Elementary Circuits/Dependent Source.pdf",
     "Elementary Circuits/Dependent Source.xopp~",
     "Elementary Circuits/Dependent Source.xopp",
