@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "58b51ecae8926b4e",
+        "id": "2a2dd0b1dd7dcee4",
         "type": "tabs",
         "children": [
           {
-            "id": "a85eccad7e857356",
+            "id": "e9a6989f29c46007",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "College Notes/Circuits/MOSFET.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "MOSFET"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -198,12 +196,12 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "a85eccad7e857356",
+  "active": "e9a6989f29c46007",
   "lastOpenFiles": [
+    "College Notes/Circuits/MOSFET.pdf",
     "Elementary Circuits/Dependent Source.md",
     "College Notes/Circuits/MOSFET.xopp~",
     "Elementary Circuits/Dependent Source.pdf",
-    "College Notes/Circuits/MOSFET.pdf",
     "Elementary Circuits/Dependent Source.xopp~",
     "Elementary Circuits/Dependent Source.xopp",
     "College Notes/Sensors/Resistive Sensors.pdf",
