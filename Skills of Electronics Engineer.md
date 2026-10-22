@@ -1,7 +1,7 @@
-- Systems Thinking
+- [[Systems Thinking]]
 	- Observation & Data Collection
 	- Boundry Mapping
-- Modeling
+- [[Modeling]]
 	- Analytical / Mathematical
 	- Statistical
 	- Circuit
