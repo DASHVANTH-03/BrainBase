@@ -11,12 +11,14 @@
             "id": "e9a6989f29c46007",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "College Notes/Circuits/MOSFET.pdf"
+                "file": "Skills of Electronics Engineer.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "MOSFET"
+              "icon": "lucide-file",
+              "title": "Skills of Electronics Engineer"
             }
           }
         ]
@@ -198,14 +200,15 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "de1cdb0870abac07",
+  "active": "e9a6989f29c46007",
   "lastOpenFiles": [
+    "College Notes/Circuits/MOSFET.pdf",
+    "Skills of Electronics Engineer.md",
     "College Notes/Circuits/MOSFET Amplifiers.pdf",
     "College Notes/Circuits/MOSFET Amplifiers.xopp",
     "College Notes/Circuits/MOSFET.xopp~",
     "College Notes/Data Science/Measure of Central Tendency.md",
     "College Notes/Data Science/Measure of Central Tendency.pdf",
-    "College Notes/Circuits/MOSFET.pdf",
     "Elementary Circuits/Dependent Source.md",
     "Elementary Circuits/Dependent Source.pdf",
     "Elementary Circuits/Dependent Source.xopp~",
@@ -214,7 +217,6 @@
     "College Notes/Sensors/Resistive Sensors.md",
     "College Notes/Circuits/Untitled.md",
     "College Notes/Circuits/MOSFET.xopp",
-    "College Notes/Circuits",
     "College Notes/Sensors/Sensor Basics.md",
     "Elementary Circuits/Voltage Divider.md",
     "Elementary Circuits/Diode Circuits/Clipper.md",

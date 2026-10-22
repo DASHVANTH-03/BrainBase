@@ -1,0 +1,11 @@
+- Systems Thinking
+	- Observation & Data Collection
+	- Boundry Mapping
+- Modeling
+	- Analytical / Mathematical
+	- Statistical
+	- Circuit
+- Model Operations
+	- Transformation
+	- Abstraction
+	- Root-Cause Diagnosis
