@@ -198,8 +198,12 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "e9a6989f29c46007",
+  "active": "de1cdb0870abac07",
   "lastOpenFiles": [
+    "Euler's Constant.pdf",
+    "Euler's Constant.xopp",
+    "Complex Numbers.pdf",
+    "Complex Numbers.xopp",
     "Elementary Circuits/Diode Circuits/Clipper.md",
     "College Notes/Circuits/MOSFET.pdf",
     "College Notes/Circuits/MOSFET.xopp~",
@@ -212,9 +216,6 @@
     "College Notes/Data Science/Measure of Central Tendency.md",
     "College Notes/Data Science/Measure of Central Tendency.pdf",
     "Elementary Circuits/Dependent Source.md",
-    "Elementary Circuits/Dependent Source.pdf",
-    "Elementary Circuits/Dependent Source.xopp~",
-    "Elementary Circuits/Dependent Source.xopp",
     "College Notes/Circuits/Untitled.md",
     "College Notes/Sensors/Sensor Basics.md",
     "Elementary Circuits/Voltage Divider.md",
