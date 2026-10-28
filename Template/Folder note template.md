@@ -1,9 +1,24 @@
-const pages = dv.pages(`"${dv.current().file.folder}"`)
-    .where(p => p.file.path !== dv.current().file.path && p.file.path.startsWith(dv.current().file.folder + "/"));
+> [!info] Folder Contents
+> ```dataview
+> LIST
+> FROM ""
+> WHERE startswith(file.path, this.file.folder + "/") AND file.path != this.file.path
+> SORT file.folder ASC, file.name ASC
+> ```
 
-// This loops through and outputs literal [[wikilinks]] that the Graph View loves
-for (let p of pages) {
-    dv.paragraph(`- [[${p.file.path}|${p.file.name}]]`);
+
+
+> [!note] Links<%*
+const currentFolder = tp.file.folder(true);
+const files = app.vault.getMarkdownFiles();
+let links = "";
+
+for (let file of files) {
+    if (file.path.startsWith(currentFolder + "/") && file.path !== tp.file.path(true)) {
+        links += `- [[${file.basename}]]\n`;
+    }
 }
+tR += links || "- *No files found.*";
+-%>
 
 
