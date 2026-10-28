@@ -3,5 +3,6 @@
   "xournalpp",
   "pdf-sidecar-generator",
   "obsidian-icon-folder",
-  "folder-notes"
+  "folder-notes",
+  "dataview"
 ]

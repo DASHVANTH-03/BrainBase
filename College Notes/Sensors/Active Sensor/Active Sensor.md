@@ -1,4 +1,0 @@
-- [[Sensor Basics]]
-- [[Resistive Sensors]]
-- [[Capacitive Sensors]]
-- [[Inductive Sensors]]

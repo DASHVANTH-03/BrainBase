@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "College Notes/Sensors/Sensor Basics.md",
+                "file": "Template/Folder note template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sensor Basics"
+              "title": "Folder note template"
             }
           }
         ]
@@ -200,15 +200,19 @@
       "pdf-sidecar-generator:Generate PDF Sidecar": false
     }
   },
-  "active": "de1cdb0870abac07",
+  "active": "e9a6989f29c46007",
   "lastOpenFiles": [
-    "College Notes/Sensors/Sensor Basics.md",
+    "College Notes/Sensors/Resistive Sensors.pdf",
     "College Notes/Sensors/Active Sensor/Active Sensor.md",
+    "Template/Folder note template.md",
+    "Template",
+    "Elementary Circuits/Diode Circuits/Diode Circuits.md",
+    "College Notes/Sensors/Active Sensor/Resistive Sensors.pdf",
+    "College Notes/Sensors/Active Sensor/Resistive Sensors.md",
+    "College Notes/Sensors/Sensor Basics.md",
     "College Notes/Sensors/Active Sensor",
     "College Notes/Sensors/Passive Sensors.md",
-    "College Notes/Sensors/Resistive Sensors.md",
     "College Notes/Sensors/Sensor Basics.pdf",
-    "College Notes/Sensors/Resistive Sensors.pdf",
     "Elementary Circuits/Diode Circuits/Clipper.pdf",
     "Euler's Constant.pdf",
     "Euler's Constant.xopp",
@@ -216,7 +220,6 @@
     "Complex Numbers.xopp",
     "Elementary Circuits/Diode Circuits/Clipper.md",
     "College Notes/Circuits/MOSFET.pdf",
-    "College Notes/Circuits/MOSFET.xopp~",
     "Skills of Electronics Engineer.md",
     "College Notes/Data Science/Measure of Central Tendency.md",
     "Elementary Circuits/Dependent Source.md",
