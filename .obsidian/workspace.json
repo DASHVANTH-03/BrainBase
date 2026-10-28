@@ -11,10 +11,12 @@
             "id": "d197369eea3ee66a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "College Notes/Sensors/Sensor Basics.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Sensor Basics"
             }
           }
         ]
@@ -197,28 +199,31 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "de1cdb0870abac07",
+  "active": "d197369eea3ee66a",
   "lastOpenFiles": [
+    "College Notes/Sensors/Passive Sensors/Thermocouple.pdf",
     "College Notes/Sensors/Sensors.md",
-    "Template/Folder note template.md",
+    "College Notes/Sensors/Passive Sensors/Thermocouple.xopp",
+    "College Notes/Sensors/Passive Sensors",
     "College Notes/Sensors/Active Sensor/Active Sensor.md",
+    "Template/Folder note template.md",
+    "College Notes/Sensors/Active Sensor.md",
+    "College Notes/Sensors/Active Sensor/Resistive Sensors.pdf",
+    "College Notes/Sensors/Active Sensor/Resistive Sensors.md",
+    "College Notes/Sensors/Active Sensor/Resistive Sensors 1.pdf",
+    "College Notes/Sensors/Active Sensor/Resistive Sensors.xopp",
+    "College Notes/Circuits/Circuits.md",
+    "College Notes/College Notes.md",
     "Untitled.md",
     "College Notes/Sensors/Sensor Basics.md",
     "College Notes/Sensors/test.md",
     "Readme.md",
     "College Notes/Sensors/Sensor Basics.pdf",
-    "College Notes/Sensors/Active Sensor/Resistive Sensors.md",
-    "College Notes/Sensors/Active Sensor/Resistive Sensors.pdf",
-    "College Notes/Sensors/Resistive Sensors.pdf",
     "Template",
     "Elementary Circuits/Diode Circuits/Diode Circuits.md",
     "College Notes/Sensors/Active Sensor",
     "College Notes/Sensors/Passive Sensors.md",
     "Elementary Circuits/Diode Circuits/Clipper.pdf",
-    "Euler's Constant.pdf",
-    "Euler's Constant.xopp",
-    "Complex Numbers.pdf",
-    "Complex Numbers.xopp",
     "Elementary Circuits/Diode Circuits/Clipper.md",
     "Skills of Electronics Engineer.md",
     "College Notes/Data Science/Measure of Central Tendency.md",
@@ -230,8 +235,6 @@
     "College Notes/Data Science/Statistics.md",
     "College Notes/Sensor.md",
     "College Notes/Untitled.md",
-    "Positive Clipper.md",
-    "Notes/Untitled.md",
-    "Welcome.md"
+    "Positive Clipper.md"
   ]
 }
