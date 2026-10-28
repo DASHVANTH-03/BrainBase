@@ -1,5 +1,7 @@
 [
   "obsidian-git",
   "xournalpp",
-  "pdf-sidecar-generator"
+  "pdf-sidecar-generator",
+  "obsidian-icon-folder",
+  "folder-notes"
 ]

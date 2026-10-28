@@ -32,9 +32,8 @@ This document covers the fundamental definitions of transduction, transducers, a
 - Sensors are classified into Active (require external power) and Passive (self-generating, no external power required).
 
 ## Related Concepts
-- [[Resistive Sensors]]
-- [[Capacitve Sensors]]
-- [[Inductive Sensors]]
+- [[Active Sens]
+- [[Passive Sensors]]
 - [[Transfer Function]]
 - [[Laplace Transform]]
 

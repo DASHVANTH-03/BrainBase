@@ -36,6 +36,7 @@ These notes provide a thorough analysis of various physical sensors, starting wi
 - Mechanical sensor resistance changes due to applied force and strain are modeled by $R = \rho \frac{l}{A}$, where $\rho$ is resistivity, $l$ is length, and $A$ is cross-sectional area.
 
 ## Related Concepts
+- [[Passive Sensors]]
 - [[Resistance]]
 - [[Wheatstone Bridge]]
 - [[Voltage Divider]]

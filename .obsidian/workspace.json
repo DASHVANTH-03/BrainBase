@@ -11,12 +11,14 @@
             "id": "e9a6989f29c46007",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Elementary Circuits/Diode Circuits/Clipper.pdf"
+                "file": "College Notes/Sensors/Sensor Basics.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Clipper"
+              "icon": "lucide-file",
+              "title": "Sensor Basics"
             }
           }
         ]
@@ -200,6 +202,14 @@
   },
   "active": "de1cdb0870abac07",
   "lastOpenFiles": [
+    "College Notes/Sensors/Sensor Basics.md",
+    "College Notes/Sensors/Active Sensor/Active Sensor.md",
+    "College Notes/Sensors/Active Sensor",
+    "College Notes/Sensors/Passive Sensors.md",
+    "College Notes/Sensors/Resistive Sensors.md",
+    "College Notes/Sensors/Sensor Basics.pdf",
+    "College Notes/Sensors/Resistive Sensors.pdf",
+    "Elementary Circuits/Diode Circuits/Clipper.pdf",
     "Euler's Constant.pdf",
     "Euler's Constant.xopp",
     "Complex Numbers.pdf",
@@ -207,17 +217,10 @@
     "Elementary Circuits/Diode Circuits/Clipper.md",
     "College Notes/Circuits/MOSFET.pdf",
     "College Notes/Circuits/MOSFET.xopp~",
-    "College Notes/Circuits/MOSFET Amplifiers.xopp~",
-    "College Notes/Circuits/MOSFET Amplifiers.pdf",
-    "College Notes/Sensors/Resistive Sensors.md",
-    "College Notes/Sensors/Sensor Basics.pdf",
     "Skills of Electronics Engineer.md",
-    "College Notes/Circuits/MOSFET Amplifiers.xopp",
     "College Notes/Data Science/Measure of Central Tendency.md",
-    "College Notes/Data Science/Measure of Central Tendency.pdf",
     "Elementary Circuits/Dependent Source.md",
     "College Notes/Circuits/Untitled.md",
-    "College Notes/Sensors/Sensor Basics.md",
     "Elementary Circuits/Voltage Divider.md",
     "College Notes/Data Science/Statistical Measure.md",
     "College Notes/Data Science/Probability.md",

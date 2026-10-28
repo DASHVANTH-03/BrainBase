@@ -1,7 +1,7 @@
 {
   "collapse-filter": false,
   "search": "",
-  "showTags": true,
+  "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": false,
@@ -12,6 +12,13 @@
       "color": {
         "a": 1,
         "rgb": 5410784
+      }
+    },
+    {
+      "query": "path:\"College Notes/Sensors\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
       }
     }
   ],
@@ -26,5 +33,5 @@
   "linkStrength": 1,
   "linkDistance": 250,
   "scale": 0.4681076563095142,
-  "close": true
+  "close": false
 }
