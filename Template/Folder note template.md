@@ -1,8 +1,9 @@
-# <% tp.file.title %>
+const pages = dv.pages(`"${dv.current().file.folder}"`)
+    .where(p => p.file.path !== dv.current().file.path && p.file.path.startsWith(dv.current().file.folder + "/"));
 
-> [!info] Folder Contents
-> ```dataview
-> LIST
-> FROM "<% tp.file.folder() %>"
-> WHERE file.path != this.file.path
-> ```
+// This loops through and outputs literal [[wikilinks]] that the Graph View loves
+for (let p of pages) {
+    dv.paragraph(`- [[${p.file.path}|${p.file.name}]]`);
+}
+
+
