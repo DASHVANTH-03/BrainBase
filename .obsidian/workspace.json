@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "College Notes/Data Science/Statistics.pdf"
+                "file": "College Notes/Circuits/MOSFET.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Statistics"
+              "title": "MOSFET"
             }
           }
         ]
@@ -201,6 +201,8 @@
   },
   "active": "d197369eea3ee66a",
   "lastOpenFiles": [
+    "College Notes/Circuits/MOSFET Amplifiers.pdf",
+    "College Notes/Data Science/Statistics.pdf",
     "College Notes/Data Science/Statistics.md",
     "College Notes/Sensors/Sensor Basics.pdf",
     "College Notes/Sensors/Passive Sensors/Thermocouple.pdf",
@@ -224,7 +226,6 @@
     "Elementary Circuits/Diode Circuits/Diode Circuits.md",
     "College Notes/Sensors/Active Sensor",
     "College Notes/Sensors/Passive Sensors.md",
-    "Elementary Circuits/Diode Circuits/Clipper.pdf",
     "Elementary Circuits/Diode Circuits/Clipper.md",
     "Skills of Electronics Engineer.md",
     "College Notes/Data Science/Measure of Central Tendency.md",
