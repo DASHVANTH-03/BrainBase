@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "College Notes/Circuits/MOSFET.pdf"
+                "file": "College Notes/Circuits/MOSFET Amplifiers.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "MOSFET"
+              "title": "MOSFET Amplifiers"
             }
           }
         ]
@@ -202,8 +202,8 @@
   "active": "de1cdb0870abac07",
   "lastOpenFiles": [
     "College Notes/Circuits/MOSFET.xopp~",
-    "College Notes/Circuits/MOSFET Amplifiers.pdf",
     "College Notes/Circuits/MOSFET.pdf",
+    "College Notes/Circuits/MOSFET Amplifiers.pdf",
     "College Notes/Data Science/Statistics.pdf",
     "College Notes/Data Science/Statistics.md",
     "College Notes/Sensors/Sensor Basics.pdf",
