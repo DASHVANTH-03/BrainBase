@@ -13,13 +13,26 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "College Notes/Data Science/Statistics.pdf"
+                "file": "College Notes/Data Science/Statistical Measure/Measure of Central Tendency.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Statistics"
+              "title": "Measure of Central Tendency"
+            }
+          },
+          {
+            "id": "683959681c9b6fba",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "College Notes/Data Science/Statistical Measure.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Statistical Measure"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -199,23 +212,24 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d197369eea3ee66a",
+  "active": "683959681c9b6fba",
   "lastOpenFiles": [
-    "College Notes/Data Science/Statistics 101.xopp~",
+    "College Notes/Data Science/Statistical Measure.md",
+    "College Notes/Data Science/Statistics.pdf",
+    "College Notes/Data Science/Statistics.md",
     "College Notes/Data Science/Statistical Measure.pdf",
+    "College Notes/Data Science/Statistical Measure/Measure of Central Tendency.pdf",
+    "College Notes/Data Science/Statistical Measure/Measure of Central Tendency.md",
+    "College Notes/Data Science/Statistical Measure",
     "College Notes/Data Science/Probability.pdf",
     "College Notes/Data Science/Probability.md",
+    "College Notes/Data Science/Statistics 101.xopp~",
     "College Notes/Data Science/Statistics 101.pdf",
     "College Notes/Sensors/Sensors.md",
     "College Notes/Circuits/MOSFET Amplifiers.pdf",
     "College Notes/Circuits/MOSFET.pdf",
-    "College Notes/Data Science/Measure of Central Tendency.pdf",
-    "College Notes/Data Science/Measure of Central Tendency.md",
-    "College Notes/Data Science/Statistics.pdf",
     "College Notes/Data Science/Statistics 101.xopp",
-    "College Notes/Data Science/Statistics.md",
     "College Notes/Sensors/Active Sensor/Active Sensor.md",
-    "College Notes/Circuits/MOSFET Amplifiers.xopp~",
     "Template/Folder note template.md",
     "College Notes/Sensors/Active Sensor.md",
     "College Notes/Sensors/Active Sensor/Resistive Sensors.md",
@@ -232,7 +246,6 @@
     "Elementary Circuits/Dependent Source.md",
     "College Notes/Circuits/Untitled.md",
     "Elementary Circuits/Voltage Divider.md",
-    "College Notes/Data Science/Statistical Measure.md",
     "College Notes/Sensor.md",
     "College Notes/Untitled.md",
     "Positive Clipper.md"
