@@ -11,14 +11,12 @@
             "id": "d197369eea3ee66a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "College Notes/Sensors/Sensors.md",
-                "mode": "source",
-                "source": false
+                "file": "College Notes/Data Science/Statistics.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Sensors"
+              "icon": "lucide-file-text",
+              "title": "Statistics"
             }
           }
         ]
@@ -201,23 +199,23 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "de1cdb0870abac07",
+  "active": "d197369eea3ee66a",
   "lastOpenFiles": [
     "College Notes/Data Science/Statistics 101.xopp~",
+    "College Notes/Data Science/Statistical Measure.pdf",
+    "College Notes/Data Science/Probability.pdf",
+    "College Notes/Data Science/Probability.md",
+    "College Notes/Data Science/Statistics 101.pdf",
+    "College Notes/Sensors/Sensors.md",
     "College Notes/Circuits/MOSFET Amplifiers.pdf",
     "College Notes/Circuits/MOSFET.pdf",
     "College Notes/Data Science/Measure of Central Tendency.pdf",
     "College Notes/Data Science/Measure of Central Tendency.md",
-    "College Notes/Data Science/Statistics 101.pdf",
     "College Notes/Data Science/Statistics.pdf",
     "College Notes/Data Science/Statistics 101.xopp",
     "College Notes/Data Science/Statistics.md",
     "College Notes/Sensors/Active Sensor/Active Sensor.md",
-    "College Notes/Sensors/Sensors.md",
-    "College Notes/Data Science/Statistical Measure.pdf",
-    "College Notes/Data Science/Probability.pdf",
     "College Notes/Circuits/MOSFET Amplifiers.xopp~",
-    "College Notes/Circuits/MOSFET.xopp~",
     "Template/Folder note template.md",
     "College Notes/Sensors/Active Sensor.md",
     "College Notes/Sensors/Active Sensor/Resistive Sensors.md",
@@ -235,7 +233,6 @@
     "College Notes/Circuits/Untitled.md",
     "Elementary Circuits/Voltage Divider.md",
     "College Notes/Data Science/Statistical Measure.md",
-    "College Notes/Data Science/Probability.md",
     "College Notes/Sensor.md",
     "College Notes/Untitled.md",
     "Positive Clipper.md"
