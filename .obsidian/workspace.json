@@ -25,10 +25,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "College Notes/Sensors/Active Sensor/Resistive Sensors.pdf"
+                "file": "College Notes/Sensors/Passive Sensors/Thermocouple.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Resistive Sensors"
+              "title": "Thermocouple"
             }
           }
         ],
@@ -214,10 +214,12 @@
   },
   "active": "683959681c9b6fba",
   "lastOpenFiles": [
+    "College Notes/Sensors/Active Sensor/Resistive Sensors.pdf",
+    "College Notes/Sensors/Passive Sensors/Flow Sensors.pdf",
+    "College Notes/Sensors/Passive Sensors/Flow Sensors.xopp",
     "College Notes/Sensors/Sensor Basics.pdf",
     "College Notes/Sensors/Sensor Basics.xopp~",
     "College Notes/Sensors/Passive Sensors/Thermocouple.pdf",
-    "College Notes/Sensors/Active Sensor/Resistive Sensors.pdf",
     "College Notes/Sensors/Active Sensor/Active Sensor.md",
     "College Notes/Sensors/Sensor Basics.md",
     "College Notes/Sensors/Sensors.md",
@@ -226,9 +228,7 @@
     "College Notes/Data Science/Statistical Measure/Measure of Central Tendency.pdf",
     "College Notes/Data Science/Statistics.pdf",
     "College Notes/Data Science/Statistical Measure.pdf",
-    "College Notes/Data Science/Statistics 101.pdf",
     "College Notes/Data Science/Statistics.md",
-    "College Notes/Data Science/Basics of Statistics.xopp~",
     "College Notes/Data Science/Statistical Measure.md",
     "College Notes/Data Science/Statistical Measure/Measure of Central Tendency.md",
     "College Notes/Data Science/Probability.md",
